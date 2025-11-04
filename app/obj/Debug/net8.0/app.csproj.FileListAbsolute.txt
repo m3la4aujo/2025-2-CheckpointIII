@@ -1,0 +1,15 @@
+/workspaces/2025-2-CheckpointIII/app/bin/Debug/net8.0/app
+/workspaces/2025-2-CheckpointIII/app/bin/Debug/net8.0/app.deps.json
+/workspaces/2025-2-CheckpointIII/app/bin/Debug/net8.0/app.runtimeconfig.json
+/workspaces/2025-2-CheckpointIII/app/bin/Debug/net8.0/app.dll
+/workspaces/2025-2-CheckpointIII/app/bin/Debug/net8.0/app.pdb
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.AssemblyInfoInputs.cache
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.AssemblyInfo.cs
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.csproj.CoreCompileInputs.cache
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.sourcelink.json
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.dll
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/refint/app.dll
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.pdb
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/app.genruntimeconfig.cache
+/workspaces/2025-2-CheckpointIII/app/obj/Debug/net8.0/ref/app.dll
